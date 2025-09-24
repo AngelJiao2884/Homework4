@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link
+        rel="stylesheet"
+        href="./style.css"
+    />
+</head>
+
+<body>
+    <!-- Loading Spinner -->
+    <div class="spinner-container" id="spinner">
+        <!-- Multi-ring spinner -->
+        <div class="spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-dots">
+                <div class="spinner-dot"></div>
+                <div class="spinner-dot"></div>
+                <div class="spinner-dot"></div>
+            </div>
+        </div>
+        
+        <!-- Alternative bar spinner (hidden by default) -->
+        <div class="spinner-bars" style="display: none;">
+            <div class="spinner-bar"></div>
+            <div class="spinner-bar"></div>
+            <div class="spinner-bar"></div>
+            <div class="spinner-bar"></div>
+            <div class="spinner-bar"></div>
+        </div>
+        
+        <!-- Progress ring spinner (hidden by default) -->
+        <div class="spinner-progress" style="display: none;">
+            <div class="spinner-progress-ring"></div>
+            <div class="spinner-progress-text">Loading...</div>
+        </div>
+        
+        <!-- Loading text -->
+        <div class="loading-text">Loading Portfolio...</div>
+    </div>
+
+    <!-- Main container using CSS Grid layout -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Angel Jiao Hu</h1>
+            <h2>Computer Science & Business Administration Student</h2>
+        </header>
+
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <a href="#summary" class="nav-item">Summary</a>
+            <a href="#skills" class="nav-item">Skills</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#education" class="nav-item">Education</a>
+            <a href="#contact" class="nav-item">Contact</a>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Floating resume download button -->
+            <a href="CV.pdf" class="resume-btn">📄 Download Resume</a>
+
+            <!-- Video Introduction -->
+            <section class="section" id="summary">
+                <h3>Video Introduction</h3>
+                <div class="video-container">
+                    <iframe width="560" height="315" 
+                        src="https://www.youtube.com/embed/BdMcysX6xeg" 
+                        title="Introduction Video"
+                        frameborder="0" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="section">
+                <h3>About Me</h3>
+                <p>
+                    My name is <strong>Angel Jiao Hu</strong>, I am a double major student from <span class="highlight">Spain</span> currently spending a year abroad as an <em>exchange student</em>. I am passionate about <strong>Technology</strong> and <strong>Business</strong> and I try to combine both worlds through <em>entrepreneurship</em>.
+                </p>
+                <p>
+                    <strong>Proactive</strong> and solutions-oriented, with a focus on <u>creativity</u> and initiative to <u>tackle new challenges</u>. Eager to learn, <strong>collaborate</strong> on projects, and <strong>contribute</strong> to the development of disruptive ideas in dynamic, <u>fast-paced environments</u>.
+                </p>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="section" id="skills">
+                <h3>Skills</h3>
+                <div class="skills-container">
+                    <!-- Computer Science skills category -->
+                    <div class="skill-category">
+                        <h4>Computer Science</h4>
+                        <div class="skill-items">
+                            <span class="skill-item">Python</span>
+                            <span class="skill-item">SQL</span>
+                            <span class="skill-item">C Programming</span>
+                            <span class="skill-item">Database Systems</span>
+                        </div>
+                    </div>
+                    <!-- Business skills category -->
+                    <div class="skill-category">
+                        <h4>Business</h4>
+                        <div class="skill-items">
+                            <span class="skill-item">Leadership</span>
+                            <span class="skill-item">Team Management</span>
+                            <span class="skill-item">Event Organization</span>
+                            <span class="skill-item">Marketing</span>
+                        </div>
+                    </div>
+                    <!-- Language skills category -->
+                    <div class="skill-category">
+                        <h4>Languages</h4>
+                        <div class="skill-items">
+                            <span class="skill-item">Spanish (Native)</span>
+                            <span class="skill-item">Chinese (Native)</span>
+                            <span class="skill-item">English (B2)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="section" id="projects">
+                <h3>Projects</h3>
+                <div class="projects-grid">
+                    <!-- Database System project card -->
+                    <div class="project-card">
+                        <h4>Database System</h4>
+                        <p>Designed and implemented a <span class="highlight">relational database</span> for a simulated bank system to improve transaction processes.</p>
+                        <img src="DBMS.jpeg" alt="Database ER diagram">
+                    </div>
+                    <!-- Python Videogame project card -->
+                    <div class="project-card">
+                        <h4>Python Videogame</h4>
+                        <p>Built a simple <em>arcade game 1942</em> using <span class="code-highlight">pixel</span> graphics and Python.</p>
+                        <img src="1942_game.webp" alt="Game screenshot">
+                    </div>
+                    <!-- Computer Structure project card -->
+                    <div class="project-card">
+                        <h4>Computer Structure</h4>
+                        <p>Created a low-level program to understand <em>binary</em> and <em>assembly</em> logic and computer architecture.</p>
+                        <img src="CS.jpg" alt="Computer architecture diagram">
+                    </div>
+                </div>
+
+                <!-- Additional Project Images with Float Layout -->
+                <div class="additional-projects">
+                    <h3>Project Gallery</h3>
+                    <div class="project-images-float">
+                        <div class="project-image-item" data-caption="Database Design">
+                            <img src="DBMS.jpeg" alt="Database ER Design">
+                        </div>
+                        <div class="project-image-item" data-caption="1942 Gameplay">
+                            <img src="1942_game.webp" alt="1942 Game Screenshot">
+                        </div>
+                        <div class="project-image-item" data-caption="Computer Architecture">
+                            <img src="CS.jpg" alt="Computer Structure">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section with Enhanced Layout -->
+            <section class="section experience-section" id="education">
+                <h3>Education & Experience</h3>
+                <table class="education-table">
+                    <thead>
+                        <tr>
+                            <th>Institution / Company</th>
+                            <th>Degree / Position</th>
+                            <th>Duration</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>University Carlos III, Madrid</td>
+                            <td>Double major in Computer Science and Business Administration</td>
+                            <td>Sept 2022 - June 2028</td>
+                        </tr>
+                        <tr>
+                            <td>StartUC3M</td>
+                            <td>Head of Communication Department</td>
+                            <td>Sept 2024 - May 2025</td>
+                        </tr>
+                        <tr>
+                            <td>StartUC3M</td>
+                            <td>Marketing Department Associate</td>
+                            <td>Oct 2023 - May 2024</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Floating Resume Button -->
+            <a href="CV.pdf" class="floating-resume-btn">
+                📄 Download Resume
+            </a>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer" id="contact">
+            <div class="contact-info">
+                <a href="mailto:aj2884@nau.edu" class="contact-item">Email me</a>
+                <a href="tel:+1928312998" class="contact-item">Phone</a>
+                <a href="https://www.linkedin.com/in/angel-jiao-hu/" class="contact-item">LinkedIn</a>
+                <a href="https://github.com/AngelJiao2884" class="contact-item">GitHub</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript for Spinner Control -->
+     
+    <script>
+        // Spinner control and page load management
+        document.addEventListener('DOMContentLoaded', function() {
+            const spinner = document.getElementById('spinner');
+            const spinnerRings = document.querySelector('.spinner');
+            const spinnerBars = document.querySelector('.spinner-bars');
+            const spinnerProgress = document.querySelector('.spinner-progress');
+            
+            // Random spinner selection for variety
+            const spinnerTypes = ['rings', 'bars', 'progress'];
+            const randomSpinner = spinnerTypes[Math.floor(Math.random() * spinnerTypes.length)];
+            
+            // Show selected spinner type
+            function showSpinnerType(type) {
+                // Hide all spinners
+                spinnerRings.style.display = 'none';
+                spinnerBars.style.display = 'none';
+                spinnerProgress.style.display = 'none';
+                
+                // Show selected spinner
+                switch(type) {
+                    case 'rings':
+                        spinnerRings.style.display = 'block';
+                        break;
+                    case 'bars':
+                        spinnerBars.style.display = 'flex';
+                        break;
+                    case 'progress':
+                        spinnerProgress.style.display = 'block';
+                        break;
+                }
+            }
+            
+            // Show random spinner
+            showSpinnerType(randomSpinner);
+            
+            // Simulate loading time with random duration (1-3 seconds)
+            const loadingTime = Math.random() * 2000 + 1000;
+            
+            // Progress animation for progress ring spinner
+            if (randomSpinner === 'progress') {
+                const progressText = document.querySelector('.spinner-progress-text');
+                let progress = 0;
+                const progressInterval = setInterval(() => {
+                    progress += Math.random() * 15;
+                    if (progress > 100) progress = 100;
+                    progressText.textContent = `Loading... ${Math.round(progress)}%`;
+                    
+                    if (progress >= 100) {
+                        clearInterval(progressInterval);
+                    }
+                }, 100);
+            }
+            
+            // Hide spinner after loading time
+            setTimeout(() => {
+                spinner.classList.add('hidden');
+                
+                // Remove spinner from DOM after transition
+                setTimeout(() => {
+                    spinner.style.display = 'none';
+                }, 500);
+            }, loadingTime);
+            
+            // Add click to change spinner type (for demonstration)
+            let currentSpinnerIndex = 0;
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 's' && spinner.style.display !== 'none') {
+                    currentSpinnerIndex = (currentSpinnerIndex + 1) % spinnerTypes.length;
+                    showSpinnerType(spinnerTypes[currentSpinnerIndex]);
+                }
+            });
+            
+            // Add spinner toggle for testing (Ctrl + S)
+            document.addEventListener('keydown', function(e) {
+                if (e.ctrlKey && e.key === 's') {
+                    e.preventDefault();
+                    if (spinner.style.display === 'none') {
+                        spinner.style.display = 'flex';
+                        spinner.classList.remove('hidden');
+                        showSpinnerType(spinnerTypes[currentSpinnerIndex]);
+                    } else {
+                        spinner.classList.add('hidden');
+                        setTimeout(() => {
+                            spinner.style.display = 'none';
+                        }, 500);
+                    }
+                }
+            });
+        });
+        
+        // Page visibility API for better performance
+        document.addEventListener('visibilitychange', function() {
+            const spinner = document.getElementById('spinner');
+            if (document.hidden && spinner.style.display !== 'none') {
+                // Pause animations when page is hidden
+                spinner.style.animationPlayState = 'paused';
+            } else if (!document.hidden && spinner.style.display !== 'none') {
+                // Resume animations when page is visible
+                spinner.style.animationPlayState = 'running';
+            }
+        });
+        
+        // Preload critical resources
+        window.addEventListener('load', function() {
+            // Ensure all images are loaded
+            const images = document.querySelectorAll('img');
+            let loadedImages = 0;
+            
+            images.forEach(img => {
+                if (img.complete) {
+                    loadedImages++;
+                } else {
+                    img.addEventListener('load', () => {
+                        loadedImages++;
+                    });
+                }
+            });
+            
+            // If all images are loaded and spinner is still showing, hide it
+            if (loadedImages === images.length) {
+                const spinner = document.getElementById('spinner');
+                if (spinner && !spinner.classList.contains('hidden')) {
+                    spinner.classList.add('hidden');
+                    setTimeout(() => {
+                        spinner.style.display = 'none';
+                    }, 500);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
